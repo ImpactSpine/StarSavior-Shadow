@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "title": "Star Savior Database - Complete Guide",
+    "description": "Complete guide for Star Savior with tier lists, character builds and beginner guides"
+  },
+  "nav": {
+    "home": "Home",
+    "characters": "Characters",
+    "tierList": "Tier List",
+    "guides": "Guides",
+    "arcana": "Arcana Cards"
+  },
+  "home": {
+    "welcome": "Welcome to Star Savior Database",
+    "subtitle": "Complete guide for beginners and advanced players",
+    "featuredGuides": "Featured Guides",
+    "quickLinks": "Quick Links",
+    "beginnerGuide": "Beginner's Guide",
+    "tierListDesc": "See best characters"
+  },
+  "characters": {
+    "title": "Characters",
+    "filters": {
+      "allElements": "All Elements",
+      "allRoles": "All Roles",
+      "allRarities": "All Rarities",
+      "beginnerFriendly": "Beginner Friendly Only",
+      "search": "Search character..."
+    },
+    "details": {
+      "role": "Role",
+      "element": "Element",
+      "rarity": "Rarity",
+      "tier": "Tier",
+      "skills": "Skills",
+      "recommendedGear": "Recommended Gear",
+      "guides": "Guide"
+    }
+  },
+  "tierList": {
+    "title": "Tier List",
+    "subtitle": "Best characters ranked for PvE and PvP",
+    "pveMode": "PvE Mode (Story/Dungeons)",
+    "pvpMode": "PvP Mode (Arena)",
+    "tier": {
+      "S": "Tier S - Must Have",
+      "A": "Tier A - Excellent",
+      "B": "Tier B - Good",
+      "C": "Tier C - Average",
+      "D": "Tier D - Niche"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error loading data",
+    "readMore": "Read More",
+    "back": "Back",
+    "language": "Language"
+  }
+}

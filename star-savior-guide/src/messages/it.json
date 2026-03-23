@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "title": "Star Savior Database - Guida Completa",
+    "description": "Guida completa per Star Savior con tier list, build personaggi e guide per principianti"
+  },
+  "nav": {
+    "home": "Home",
+    "characters": "Personaggi",
+    "tierList": "Tier List",
+    "guides": "Guide",
+    "arcana": "Carte Arcana"
+  },
+  "home": {
+    "welcome": "Benvenuto nel Database di Star Savior",
+    "subtitle": "Guida completa per principianti e giocatori esperti",
+    "featuredGuides": "Guide in Evidenza",
+    "quickLinks": "Link Rapidi",
+    "beginnerGuide": "Guida per Principianti",
+    "tierListDesc": "Vedi i migliori personaggi"
+  },
+  "characters": {
+    "title": "Personaggi",
+    "filters": {
+      "allElements": "Tutti gli Elementi",
+      "allRoles": "Tutti i Ruoli",
+      "allRarities": "Tutte le Rarit\u00e0",
+      "beginnerFriendly": "Solo per Principianti",
+      "search": "Cerca personaggio..."
+    },
+    "details": {
+      "role": "Ruolo",
+      "element": "Elemento",
+      "rarity": "Rarit\u00e0",
+      "tier": "Tier",
+      "skills": "Abilit\u00e0",
+      "recommendedGear": "Equipaggiamento Consigliato",
+      "guides": "Guida"
+    }
+  },
+  "tierList": {
+    "title": "Tier List",
+    "subtitle": "Migliori personaggi classificati per PvE e PvP",
+    "pveMode": "Modalit\u00e0 PvE (Storia/Dungeon)",
+    "pvpMode": "Modalit\u00e0 PvP (Arena)",
+    "tier": {
+      "S": "Tier S - Must Have",
+      "A": "Tier A - Eccellente",
+      "B": "Tier B - Buono",
+      "C": "Tier C - Medio",
+      "D": "Tier D - Nicchia"
+    }
+  },
+  "common": {
+    "loading": "Caricamento...",
+    "error": "Errore nel caricamento dati",
+    "readMore": "Leggi Tutto",
+    "back": "Indietro",
+    "language": "Lingua"
+  }
+}
